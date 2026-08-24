@@ -93,3 +93,5 @@ backup_face*
 
 # Third-party cloned repo (clone separately)
 Silent-Face-Anti-Spoofing/
+.env.example
+.env.example.*
