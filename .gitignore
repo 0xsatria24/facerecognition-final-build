@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+venv311/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Project specific
+models/
+temp_opencv_zoo/
+logs/
+screenshots/
+received_attendance/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+FRDB.dat
+FRDB.dat-shm
+FRDB.dat-wal
+
+# Configuration
+config.py
+settings.json
+temp_sensor_config.json
+
+# Generated/temporary files
+*.log
+*.key
+.hwid
+.python-version
+CONVERSATION.md
+TEST_RESOLUTION.md
+
+# Backup files
+*.backup
+*.bak
+
+# License/credentials
+app_license.key
+decrypt_blob.py
+
+# Misc
+pyenv-installer.bat
+(1).gitignore.txt
+=0.7.3
+
+# Docker
+.dockerignore
+
+# Backup directories
+backup_face*
