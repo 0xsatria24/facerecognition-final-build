@@ -90,3 +90,6 @@ pyenv-installer.bat
 
 # Backup directories
 backup_face*
+
+# Third-party cloned repo (clone separately)
+Silent-Face-Anti-Spoofing/
